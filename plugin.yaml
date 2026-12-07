@@ -1,7 +1,7 @@
 api_version: 1
 name: db-import-host
 lerd: ">=1.38"
-version: 0.1.0
+version: 0.1.1
 description: Bring your databases over from a MySQL, MariaDB or PostgreSQL server installed on this machine
 docs: DOCS.md
 icon: icon.svg
